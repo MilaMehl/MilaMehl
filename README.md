@@ -1,7 +1,5 @@
 <h1>Hi, I'm Camila (Mila) ♡</h1>
 
----
-
 ### ♡ Education & Technologies
 
 * **Education:** B.Sc. in Computer Science (3rd Semester)
