@@ -1,8 +1,4 @@
 <h1>Hi, I'm Camila (Mila) ♡</h1>
-<h3>Junior Pixel Artist & Technical Artist</h3>
-
-### ♡ Interests
-Game Art | Pixel Art & Animation | 3D Art | Game Design | Technical Art (Unity)
 
 ---
 
@@ -12,7 +8,8 @@ Game Art | Pixel Art & Animation | 3D Art | Game Design | Technical Art (Unity)
 * **Languages:** <br>
   ♡ Portuguese (Native) <br>
   ♡ English (Intermediate) <br>
-  ♡ Japanese (Current learning) <br>
+  ♡ Spanish (Current learning) <br>
+  ♡ French (Current learning) <br>
 * **Tools & Tech:** 
   <p align="left">
     <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
