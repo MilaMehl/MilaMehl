@@ -2,7 +2,7 @@
 
 ### ♡ Education & Technologies
 
-* **Education:** B.Sc. in Computer Science (3rd Semester)
+* **Education:** B.Sc. in Computer Science (4rd Semester)
 * **Languages:** <br>
   ♡ Portuguese (Native) <br>
   ♡ English (Intermediate) <br>
